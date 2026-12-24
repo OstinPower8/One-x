@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <radialGradient id="plinthGlow" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#2B1412"/>
+      <stop offset="52%" stop-color="#141111"/>
+      <stop offset="100%" stop-color="#0A0909"/>
+    </radialGradient>
+    <linearGradient id="metalRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F1EC"/>
+      <stop offset="28%" stop-color="#9A9490"/>
+      <stop offset="54%" stop-color="#2C2726"/>
+      <stop offset="78%" stop-color="#D7CEC7"/>
+      <stop offset="100%" stop-color="#6B6460"/>
+    </linearGradient>
+    <linearGradient id="enamelRed" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#F25B3D"/>
+      <stop offset="38%" stop-color="#C8281C"/>
+      <stop offset="78%" stop-color="#8B170F"/>
+      <stop offset="100%" stop-color="#5E0E09"/>
+    </linearGradient>
+    <linearGradient id="glossSlice" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="pinShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="26" stdDeviation="24" flood-color="#000000" flood-opacity="0.78"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#plinthGlow)"/>
+  <line x1="64" y1="64" x2="736" y2="64" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <line x1="64" y1="936" x2="736" y2="936" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <line x1="64" y1="500" x2="148" y2="500" stroke="#FFFFFF" stroke-opacity="0.16"/>
+  <line x1="652" y1="500" x2="736" y2="500" stroke="#FFFFFF" stroke-opacity="0.16"/>
+
+  <!-- Subtle architectural grid base -->
+  <g stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1">
+    <line x1="400" y1="120" x2="400" y2="880"/>
+    <line x1="160" y1="500" x2="640" y2="500"/>
+    <circle cx="400" cy="500" r="245" fill="none"/>
+    <circle cx="400" cy="500" r="185" fill="none"/>
+  </g>
+
+  <!-- Die-struck enamel pin centerpiece -->
+  <g filter="url(#pinShadow)" transform="translate(400 492)">
+    <!-- Outer chamfered steel bezel -->
+    <polygon points="0,-212 162,0 0,212 -162,0" fill="url(#metalRim)"/>
+    <!-- Inner stepped recessed rim -->
+    <polygon points="0,-188 142,0 0,188 -142,0" fill="#1D1919"/>
+    <!-- Hard enamel vermilion core -->
+    <polygon points="0,-174 130,0 0,174 -130,0" fill="url(#enamelRed)"/>
+    <!-- Faceted inner metal divider -->
+    <line x1="0" y1="-174" x2="0" y2="174" stroke="url(#metalRim)" stroke-width="6"/>
+    <line x1="-130" y1="0" x2="130" y2="0" stroke="url(#metalRim)" stroke-width="6"/>
+    <polygon points="0,-96 68,0 0,96 -68,0" fill="none" stroke="url(#metalRim)" stroke-width="6"/>
+    <polygon points="0,-78 54,0 0,78 -54,0" fill="#100D0D"/>
+    <polygon points="0,-46 32,0 0,46 -32,0" fill="url(#enamelRed)"/>
+    <!-- Specular enamel sheen -->
+    <polygon points="0,-174 130,0 0,0 -130,0" fill="url(#glossSlice)"/>
+  </g>
+
+  <!-- Quiet studio plate caption -->
+  <text x="64" y="102" fill="#EAE3DC" fill-opacity="0.58" font-family="monospace" font-size="16" letter-spacing="2.4">SABLE PRESS / OBJECT 05</text>
+  <text x="736" y="102" text-anchor="end" fill="#F27A5A" font-family="monospace" font-size="16" letter-spacing="2">04</text>
+  <text x="64" y="906" fill="#EAE3DC" fill-opacity="0.46" font-family="monospace" font-size="14" letter-spacing="1.8">HARD ENAMEL · NICKEL BEZEL · 32MM</text>
+  <text x="736" y="906" text-anchor="end" fill="#EAE3DC" fill-opacity="0.46" font-family="monospace" font-size="14" letter-spacing="1.8">PLATE A</text>
+</svg>

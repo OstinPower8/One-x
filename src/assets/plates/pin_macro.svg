@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="macroRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E53E28"/>
+      <stop offset="45%" stop-color="#B92016"/>
+      <stop offset="100%" stop-color="#5B0D08"/>
+    </linearGradient>
+    <linearGradient id="bevelEdge" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2A2423"/>
+      <stop offset="32%" stop-color="#B9B0A8"/>
+      <stop offset="56%" stop-color="#FFFFFF"/>
+      <stop offset="80%" stop-color="#8B827B"/>
+      <stop offset="100%" stop-color="#1E1A1A"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="#0D0B0B"/>
+  <!-- Extreme zoomed diamond facet geometry filling viewport -->
+  <g transform="translate(400 500) scale(1.75)">
+    <polygon points="0,-240 200,0 0,240 -200,0" fill="url(#bevelEdge)"/>
+    <polygon points="0,-206 168,0 0,206 -168,0" fill="#181313"/>
+    <polygon points="0,-188 152,0 0,188 -152,0" fill="url(#macroRed)"/>
+    <line x1="0" y1="-188" x2="0" y2="188" stroke="url(#bevelEdge)" stroke-width="10"/>
+    <line x1="-152" y1="0" x2="152" y2="0" stroke="url(#bevelEdge)" stroke-width="10"/>
+    <polygon points="0,-96 76,0 0,96 -76,0" fill="none" stroke="url(#bevelEdge)" stroke-width="10"/>
+    <polygon points="0,-64 50,0 0,64 -50,0" fill="#0E0B0B"/>
+    <polygon points="0,-28 22,0 0,28 -22,0" fill="#E24A2E"/>
+  </g>
+
+  <!-- Crisp registration reticle -->
+  <g stroke="#F6C9B8" stroke-opacity="0.55" stroke-width="1">
+    <line x1="360" y1="500" x2="440" y2="500"/>
+    <line x1="400" y1="460" x2="400" y2="540"/>
+  </g>
+  <rect x="64" y="64" width="672" height="872" fill="none" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <text x="86" y="104" fill="#FBF9F7" fill-opacity="0.72" font-family="monospace" font-size="15" letter-spacing="2.2">MACRO BEVEL / 4:1 STUDY</text>
+  <text x="714" y="906" text-anchor="end" fill="#FBF9F7" fill-opacity="0.72" font-family="monospace" font-size="15" letter-spacing="2">PLATE C</text>
+</svg>

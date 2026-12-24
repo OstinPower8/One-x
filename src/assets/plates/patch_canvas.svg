@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <pattern id="canvasWeave" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#E3DAD0"/>
+      <line x1="0" y1="6" x2="12" y2="6" stroke="#D2C7BC" stroke-width="1"/>
+      <line x1="6" y1="0" x2="6" y2="12" stroke="#D8CEC4" stroke-width="1"/>
+    </pattern>
+    <filter id="lift" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#1E1712" flood-opacity="0.34"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#canvasWeave)"/>
+  <!-- Waxed canvas seam lines -->
+  <line x1="120" y1="0" x2="120" y2="1000" stroke="#A6998D" stroke-width="2" stroke-dasharray="10 6"/>
+  <line x1="680" y1="0" x2="680" y2="1000" stroke="#A6998D" stroke-width="2" stroke-dasharray="10 6"/>
+
+  <g filter="url(#lift)" transform="translate(150 280)">
+    <rect width="500" height="440" fill="#141212"/>
+    <rect x="18" y="18" width="464" height="404" fill="none" stroke="#C8281C" stroke-width="3" stroke-dasharray="10 6"/>
+    <polygon points="250,76 346,196 250,316 154,196" fill="#C8281C"/>
+    <polygon points="250,126 306,196 250,266 194,196" fill="#141212"/>
+    <polygon points="250,162 276,196 250,230 224,196" fill="#F2EBE6"/>
+    <text x="250" y="376" text-anchor="middle" fill="#EAE3DC" font-family="monospace" font-size="22" letter-spacing="6">SABLE PRESS</text>
+  </g>
+
+  <text x="64" y="88" fill="#2A231E" font-family="monospace" font-size="16" letter-spacing="2">CANVAS APPLICATION / 18OZ</text>
+  <text x="736" y="924" text-anchor="end" fill="#2A231E" font-family="monospace" font-size="15" letter-spacing="2">SURFACE 02</text>
+</svg>

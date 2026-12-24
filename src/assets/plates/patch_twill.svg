@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <pattern id="carbonTwill" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#171515"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#221E1E" stroke-width="4"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#carbonTwill)"/>
+  <line x1="0" y1="500" x2="800" y2="500" stroke="#FFFFFF" stroke-opacity="0.06"/>
+  <line x1="400" y1="0" x2="400" y2="1000" stroke="#FFFFFF" stroke-opacity="0.06"/>
+
+  <!-- Close-up stitched overlock diamond emblem -->
+  <g transform="translate(400 500)">
+    <polygon points="0,-290 220,0 0,290 -220,0" fill="#C8281C"/>
+    <polygon points="0,-266 200,0 0,266 -200,0" fill="none" stroke="#F6C9B8" stroke-width="3" stroke-dasharray="10 7"/>
+    <polygon points="0,-196 144,0 0,196 -144,0" fill="#100E0E"/>
+    <polygon points="0,-116 84,0 0,116 -84,0" fill="none" stroke="#F2EBE6" stroke-width="4"/>
+    <polygon points="0,-60 44,0 0,60 -44,0" fill="#C8281C"/>
+  </g>
+
+  <text x="64" y="88" fill="#EAE3DC" fill-opacity="0.6" font-family="monospace" font-size="16" letter-spacing="2">MERROWED EDGE MACRO</text>
+  <text x="736" y="924" text-anchor="end" fill="#EAE3DC" fill-opacity="0.6" font-family="monospace" font-size="15" letter-spacing="2">SURFACE 04</text>
+</svg>

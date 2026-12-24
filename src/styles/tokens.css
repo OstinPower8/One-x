@@ -1,0 +1,162 @@
+/* ==========================================================================
+   Sable Press - Drop 04 Design Tokens, Typography & Reset
+   Carbon (#0A0909) / Iron Slate (#161414) + Kiln Vermilion (#C8281C) Chapters
+   ========================================================================== */
+
+:root {
+  /* Strict Surfaces */
+  --bg-obsidian: #0A0909;
+  --bg-slate: #161414;
+  --bg-cobalt: #C8281C;
+
+  /* Brand & Optical Shader Accents (Kiln Vermilion & Warm Bone) */
+  --gemini-core-blue: #C8281C;
+  --gemini-mid-blue: #E24A2E;
+  --gemini-light-blue: #F27A5A;
+  --gemini-cyan-ice: #F6C9B8;
+  --gemini-pale-ice: #F2EBE6;
+  --fg-primary: #FBF9F7;
+  --fg-muted: rgba(251, 249, 247, 0.68);
+  --fg-secondary: rgba(251, 249, 247, 0.44);
+  --fg-dim: rgba(251, 249, 247, 0.22);
+
+  /* Structural 1px Hairlines */
+  --hairline: rgba(251, 249, 247, 0.13);
+  --hairline-strong: rgba(251, 249, 247, 0.28);
+  --hairline-cobalt: rgba(242, 122, 90, 0.45);
+
+  /* Shape Lock: Sharp Architectural 0px Corners */
+  --radius-sharp: 0px;
+
+  /* Typography: 2+1 Pairing (Barlow Condensed + DM Sans + IBM Plex Mono) */
+  --font-display: 'Barlow Condensed', 'DM Sans', sans-serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Motion Curves */
+  --ease-expo-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-expo-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  /* Outer Layout Grid Margin */
+  --hud-pad-x: clamp(16px, 2.5vw, 36px);
+  --hud-pad-y: clamp(14px, 2.0vw, 24px);
+
+  /* Systemic Z-Index Scale */
+  --z-canvas: 1;
+  --z-content: 10;
+  --z-curtain: 25;
+  --z-hud: 40;
+  --z-stage: 50;
+  --z-drawer-backdrop: 54;
+  --z-drawer: 55;
+  --z-grain: 60;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+}
+
+html {
+  background-color: var(--bg-obsidian);
+  color: var(--fg-primary);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: geometricPrecision;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg-obsidian);
+  color: var(--fg-primary);
+  min-height: 100dvh;
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--gemini-core-blue);
+  color: var(--fg-primary);
+}
+
+/* Instant 1-Frame Polarity Cut Surface State (Kiln Vermilion Chapters) */
+body.is-cobalt-polarity {
+  background-color: var(--bg-cobalt);
+}
+
+body.is-scroll-locked {
+  overflow: hidden;
+}
+
+img,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  border-radius: 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+.z-word {
+  display: inline-block;
+  margin-right: 0;
+}
+
+:focus-visible {
+  outline: 1px solid var(--gemini-cyan-ice);
+  outline-offset: 2px;
+}
+
+.gs-film-grain {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-grain);
+  pointer-events: none;
+  opacity: 0.038;
+  mix-blend-mode: overlay;
+  background-repeat: repeat;
+  background-size: 128px 128px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

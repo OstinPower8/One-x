@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <pattern id="twillDark" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#181515"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#242020" stroke-width="3"/>
+    </pattern>
+    <pattern id="twillBone" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#E8E1D9"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#DAD1C8" stroke-width="3"/>
+    </pattern>
+    <pattern id="twillRed" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#C8281C"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#AE2015" stroke-width="3"/>
+    </pattern>
+    <filter id="patchShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="#100E0E"/>
+  <rect x="64" y="64" width="672" height="872" fill="#161414" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <text x="98" y="114" fill="#EAE3DC" fill-opacity="0.65" font-family="monospace" font-size="16" letter-spacing="2.4">WOVEN PATCH ARCHIVE / 06 PCS</text>
+  <line x1="98" y1="138" x2="702" y2="138" stroke="#FFFFFF" stroke-opacity="0.12"/>
+
+  <!-- 6 Stitched Woven Patches Grid -->
+  <g filter="url(#patchShadow)">
+    <!-- Patch 1: Red Diamond Square -->
+    <g transform="translate(108 184)">
+      <rect width="268" height="200" fill="url(#twillRed)"/>
+      <rect x="8" y="8" width="252" height="184" fill="none" stroke="#F6C9B8" stroke-width="2" stroke-dasharray="6 4"/>
+      <polygon points="134,36 186,100 134,164 82,100" fill="#0E0C0C"/>
+      <polygon points="134,62 162,100 134,138 106,100" fill="#F2EBE6"/>
+    </g>
+
+    <!-- Patch 2: Bone Wordmark Bar -->
+    <g transform="translate(424 184)">
+      <rect width="268" height="200" fill="url(#twillBone)"/>
+      <rect x="8" y="8" width="252" height="184" fill="none" stroke="#221E1E" stroke-width="2.5" stroke-dasharray="6 4"/>
+      <text x="134" y="96" text-anchor="middle" fill="#121010" font-family="sans-serif" font-weight="700" font-size="38" letter-spacing="2">SABLE</text>
+      <text x="134" y="132" text-anchor="middle" fill="#C8281C" font-family="monospace" font-weight="600" font-size="16" letter-spacing="5">PRESS 04</text>
+    </g>
+
+    <!-- Patch 3: Dark Field Coordinates -->
+    <g transform="translate(108 424)">
+      <rect width="268" height="176" fill="url(#twillDark)"/>
+      <rect x="8" y="8" width="252" height="160" fill="none" stroke="#EAE3DC" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="5 4"/>
+      <text x="134" y="76" text-anchor="middle" fill="#FBF9F7" font-family="monospace" font-size="22" letter-spacing="4">DROP // 04</text>
+      <line x1="54" y1="96" x2="214" y2="96" stroke="#C8281C" stroke-width="3"/>
+      <text x="134" y="128" text-anchor="middle" fill="#EAE3DC" fill-opacity="0.72" font-family="monospace" font-size="13" letter-spacing="2">FIELD EDITION</text>
+    </g>
+
+    <!-- Patch 4: Circular Mark -->
+    <g transform="translate(424 424)">
+      <rect width="268" height="176" fill="url(#twillRed)"/>
+      <rect x="8" y="8" width="252" height="160" fill="none" stroke="#100E0E" stroke-width="2.5" stroke-dasharray="6 4"/>
+      <circle cx="134" cy="88" r="56" fill="none" stroke="#FBF9F7" stroke-width="2.5"/>
+      <polygon points="134,48 164,88 134,128 104,88" fill="#FBF9F7"/>
+      <polygon points="134,72 146,88 134,104 122,88" fill="#C8281C"/>
+    </g>
+
+    <!-- Patch 5: Long Horizontal Woven Tab -->
+    <g transform="translate(108 640)">
+      <rect width="584" height="110" fill="url(#twillDark)"/>
+      <rect x="8" y="8" width="568" height="94" fill="none" stroke="#C8281C" stroke-width="2" stroke-dasharray="8 5"/>
+      <polygon points="62,33 82,55 62,77 42,55" fill="#C8281C"/>
+      <text x="300" y="64" text-anchor="middle" fill="#FBF9F7" font-family="sans-serif" font-weight="700" font-size="28" letter-spacing="6">ARCHIVE EDITION 04</text>
+      <polygon points="522,33 542,55 522,77 502,55" fill="#C8281C"/>
+    </g>
+
+    <!-- Patch 6: Compact Number Seal -->
+    <g transform="translate(108 784)">
+      <rect width="268" height="96" fill="url(#twillBone)"/>
+      <rect x="6" y="6" width="256" height="84" fill="none" stroke="#C8281C" stroke-width="2" stroke-dasharray="5 3"/>
+      <text x="134" y="59" text-anchor="middle" fill="#121010" font-family="monospace" font-weight="600" font-size="24" letter-spacing="4">NO. 001 / 250</text>
+    </g>
+
+    <g transform="translate(424 784)">
+      <rect width="268" height="96" fill="url(#twillRed)"/>
+      <rect x="6" y="6" width="256" height="84" fill="none" stroke="#FBF9F7" stroke-width="2" stroke-dasharray="5 3"/>
+      <text x="134" y="59" text-anchor="middle" fill="#FBF9F7" font-family="monospace" font-weight="600" font-size="22" letter-spacing="4">IRON-ON / SEW</text>
+    </g>
+  </g>
+</svg>

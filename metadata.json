@@ -1,0 +1,8 @@
+{
+  "name": "Sable Press — Drop 04",
+  "description": "Limited-edition apparel and objects drop presented through kinetic scroll chapters and an interactive lookbook storefront.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

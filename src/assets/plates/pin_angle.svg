@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bgTone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1A1A"/>
+      <stop offset="100%" stop-color="#0B0A0A"/>
+    </linearGradient>
+    <linearGradient id="sideSteel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6DDD6"/>
+      <stop offset="50%" stop-color="#6F6763"/>
+      <stop offset="100%" stop-color="#221E1E"/>
+    </linearGradient>
+    <linearGradient id="redFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EA5032"/>
+      <stop offset="65%" stop-color="#B11F15"/>
+      <stop offset="100%" stop-color="#6A100B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bgTone)"/>
+  <line x1="64" y1="64" x2="736" y2="64" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <line x1="64" y1="936" x2="736" y2="936" stroke="#FFFFFF" stroke-opacity="0.1"/>
+
+  <!-- Technical profile elevation & rear butterfly clutch -->
+  <g transform="translate(400 355)">
+    <polygon points="0,-138 188,0 0,138 -188,0" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-dasharray="6 6"/>
+    <!-- Extruded thickness shadow -->
+    <polygon points="0,-108 150,24 0,156 -150,24" fill="#040404" opacity="0.65"/>
+    <polygon points="0,-116 144,12 0,140 -144,12" fill="url(#sideSteel)"/>
+    <!-- Top face tilted -->
+    <polygon points="0,-128 144,0 0,128 -144,0" fill="url(#sideSteel)"/>
+    <polygon points="0,-106 118,0 0,106 -118,0" fill="url(#redFace)"/>
+    <line x1="0" y1="-106" x2="0" y2="106" stroke="#E8E0D8" stroke-width="4.5"/>
+    <line x1="-118" y1="0" x2="118" y2="0" stroke="#E8E0D8" stroke-width="4.5"/>
+    <polygon points="0,-54 58,0 0,54 -58,0" fill="#100D0D" stroke="#E8E0D8" stroke-width="4"/>
+  </g>
+
+  <!-- Rear clutch orthographic profile -->
+  <g transform="translate(400 680)">
+    <line x1="-220" y1="0" x2="220" y2="0" stroke="#FFFFFF" stroke-opacity="0.18"/>
+    <rect x="-136" y="-8" width="272" height="16" fill="url(#sideSteel)"/>
+    <rect x="-108" y="-22" width="216" height="14" fill="#C8281C"/>
+    <!-- Post and butterfly wings -->
+    <rect x="-6" y="8" width="12" height="46" fill="url(#sideSteel)"/>
+    <path d="M-38 24 C-66 10 -66 56 -32 48 L-12 34 L-12 20 Z" fill="url(#sideSteel)"/>
+    <path d="M38 24 C66 10 66 56 32 48 L12 34 L12 20 Z" fill="url(#sideSteel)"/>
+    <rect x="-18" y="14" width="36" height="22" fill="#2B2625" stroke="#D5CCC4" stroke-width="2"/>
+    <text x="0" y="96" text-anchor="middle" fill="#EAE3DC" fill-opacity="0.54" font-family="monospace" font-size="13" letter-spacing="2">PROFILE / CLUTCH FASTENER</text>
+  </g>
+
+  <text x="64" y="102" fill="#EAE3DC" fill-opacity="0.58" font-family="monospace" font-size="16" letter-spacing="2.4">TECHNICAL ELEVATION</text>
+  <text x="736" y="102" text-anchor="end" fill="#F27A5A" font-family="monospace" font-size="16" letter-spacing="2">3.2MM</text>
+  <text x="64" y="906" fill="#EAE3DC" fill-opacity="0.46" font-family="monospace" font-size="14" letter-spacing="1.8">DIECAST ZINC · HARD ENAMEL FILL</text>
+  <text x="736" y="906" text-anchor="end" fill="#EAE3DC" fill-opacity="0.46" font-family="monospace" font-size="14" letter-spacing="1.8">PLATE B</text>
+</svg>
